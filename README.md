@@ -37,21 +37,21 @@
 ```json
 [
   {
+    "company": "Ericsson",
+    "position": "Junior Software Developer"
+  },
+  {
+    "company": "Ericsson",
+    "position": "Intern Software Developer"
+  },
+  {
     "company": "Geberit",
     "position": "Software Engineer Intern"
   },
   {
     "company": "Geberit",
-    "position": "Projekt Innowacja Participant"
+    "position": "Trainee"
   },
-  {
-    "company": "ZF Friedrichshafen AG",
-    "position": "Projekt Innowacja Participant"
-  },
-  {
-    "company": "HTD Health",
-    "position": "Projekt Innowacja Participant"
-  }
 ]
 ```
 
